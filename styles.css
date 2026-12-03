@@ -75,11 +75,11 @@ header {
 
 header .profile-image {
   margin-top: 50px;
-  width: 150px;
-  height: 150px;
+  width: 200px;
+  height: 200px;
   border-radius: 50%;
-  border: 3px solid white;
-  transition: all .5s;
+  border: 2px solid white;
+  transition: all .4s;
 }
 
 header .profile-image:hover {
@@ -131,6 +131,11 @@ ul.skills {
 
 .skills li:nth-child(odd) {
   background: #0399ff;
+}
+
+.gallery {
+  max-width: 400px;
+  max-height: 800px;
 }
 
 footer {
